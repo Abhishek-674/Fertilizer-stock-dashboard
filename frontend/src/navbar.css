@@ -1,0 +1,70 @@
+.navbar-div{
+    display: flex;
+    flex-direction: column;
+    /* border: 3px solid red; */
+    height: 70px;
+    width: 100%;
+   position: fixed;
+   top: 0;
+   z-index: +10;
+   background-image: linear-gradient(to right top, #151717, #131415, #111212, #0e0f0f, #0b0b0b);
+}
+.navbar {
+    background-image: linear-gradient(to right top, #151717, #131415, #111212, #0e0f0f, #0b0b0b);
+     text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+    height: 100%;
+    width: 50%;
+    /* border: 3px solid green; */
+    margin-left: 2%;
+     
+
+}
+.navbar li a{
+    color: rgb(244, 243, 243);
+   
+
+}
+
+.navbar li{
+    /* border: 2px solid red; */
+    margin:0px 100px;
+    list-style: none;
+    font-size: larger;
+    /* border: 2px solid red; */
+    width: 23%;
+    font-size: 1.2vw;
+    margin: 0px;
+}
+
+
+
+#login{
+  
+    margin-left: 150%;
+    margin-top: 20px;
+    font-size: x-large;
+}
+#signup{
+   
+    margin-left: 170%;
+    margin-top: -50px;
+    font-size: x-large;
+   
+}
+#logout{
+    position: absolute;
+    left: 150%;
+    width: 30%;
+   
+
+}
+#logout span {
+    color: rgb(51, 191, 237);
+    font-family: cursive;
+}
+.navbar li.active a {
+    color: red;
+
+  }

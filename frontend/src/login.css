@@ -1,0 +1,73 @@
+.login_body{
+       
+  
+        /* box-sizing: border-box; */
+        display: flex;
+        width: 100%;
+        height: 110vh;
+        margin-top: -79px;
+        background-image: radial-gradient(circle, #0b0c0c, #212324, #373a3c, #4f5155, #6a6a6f);
+
+}
+.login-div{
+    border: 2px solid rgb(31, 245, 234);
+    position: absolute;
+    padding: 20px;
+    left: 60%;
+    top: 26%;
+    width: 38%;
+    /* margin: auto; */
+    height: 400px;
+     /* margin-top: 10%; */
+    border-radius: 30px;
+    background-image: linear-gradient(to right top, #111010, #0e0e0e, #0c0b0b, #080808, #050505, #0a090a, #0e0e0f, #111113, #18191b, #1e2123, #242a2b, #2b3232);
+   
+}
+.login-div h1{
+   text-align: center;
+   color: aliceblue;
+   font-style: oblique;
+   /* border: 3px solid red; */
+   position: relative;
+   top: 20px;
+ font-family: cursive;
+ font-size: 2.8vw;
+
+}
+.login-div input{
+    display: block;
+    width: 70%;
+    margin: 50px auto;
+    height: 50px;
+    border: 2px solid rgb(54, 182, 241);
+    /* border: 3px solid red; */
+    border-radius: 10px;
+    text-align: center;
+}
+.login_button{
+    margin-left: 4%;
+    height: 44px;
+    width: 35%;
+    border-style: none;
+    cursor: pointer;
+    border-radius: 15px;
+    background-color:rgb(12, 191, 227);
+    color: whitesmoke;
+    font-size: larger;
+}
+.login_button:hover{
+    background-color: rgb(201, 84, 84);
+  }
+
+  .image_div{
+      height: 75vh;
+      width: 55%;
+      /* border: 4px solid red; */
+      position: absolute;
+      top: 16%;
+      left: 3%;
+      background-image:url(../../images/naanodap.jpg);
+      
+    background-size: 100% 100%;
+    border-radius:20px;
+  }

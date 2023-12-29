@@ -1,0 +1,89 @@
+
+.main_div{
+  /* border: 2px solid red; */
+  height: 1000px;
+  background-image: linear-gradient(to left, #292e2e, #333838, #3d4242, #484d4d, #535858);
+
+}
+.product_list_heading{
+    /* border: 2px solid red; */
+    text-align: center;
+    position: relative;
+    top: 120px;
+    height: 130px;
+    font-family:serif;
+    font-size:1.5vw;
+}
+.product_list_heading h1{
+    font-size: 3vw;
+}
+.product_list-div{
+  
+    /* height: 86vh; */
+    background-image: linear-gradient(to left, #292e2e, #333838, #3d4242, #484d4d, #535858);
+    color: rgb(255, 255, 255);
+    /* border: 2px solid red; */
+    width: 100%;
+}
+.product_list{
+    width: 80%;
+    text-align: center;
+    margin-top: 12%;
+    margin-left: 10%;
+  
+    /* border: 2px solid rgb(38, 218, 86); */
+    
+   
+}
+.product_list ul li{
+    
+    border: 2px solid skyblue;
+    width: 200px;
+    font-size: 1.5vw;
+    overflow: hidden;
+    word-wrap: break-word;
+    text-align: center;
+   
+}
+.product_list ul{
+    margin: 0px;
+    display: flex;
+    list-style: none;
+    
+}
+.list_heading{
+    font-size: larger;
+    font-weight: bolder;
+    /* border: 2px solid red; */
+    height: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+.list_heading li{
+    text-align: center;
+    line-height: 65px;
+}
+.product_list button{
+    /* border: 2px solid red; */
+    height: 80%;
+    font-size:small;
+    width: 70%;
+    background-color: aqua;
+    border-radius: 10px;
+    padding: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 4%;
+}
+.product_list button:hover{
+    background-color: rgb(229, 49, 42);
+}
+
+#search_box{
+    /* border: 2px solid red; */
+    width: 35%;
+    height: 40% ;
+    margin-top: 2%;
+    text-align: center;
+    font-size: larger;
+}

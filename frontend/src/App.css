@@ -1,0 +1,13 @@
+.main{
+  width: 100vw;
+  height: 5000px;
+  background-color: rgb(9, 8, 8);
+}
+.heading{
+  display: flex;
+  justify-content: center;
+}
+.heading h1{
+  margin-top: 10px;
+  color: aliceblue;
+}
